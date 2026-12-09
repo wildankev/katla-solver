@@ -1,0 +1,13 @@
+{
+  "name": "wordle-katla-solver",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fast client-side Wordle (EN) & Katla (ID) solver with NYT Wordle UI, Shannon Entropy & Minimax",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/engine.test.mjs",
+    "build:dicts": "python scripts/build_offline_dicts.py",
+    "sync:dicts": "python scripts/sync_wordlists.py"
+  }
+}

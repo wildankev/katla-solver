@@ -1,0 +1,17 @@
+{
+  "name": "Wordle & Katla Solver",
+  "short_name": "Wordle Solver",
+  "description": "Solver cepat berbasis Shannon Entropy & Minimax untuk Wordle (EN) dan Katla (ID).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6aaa64",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
